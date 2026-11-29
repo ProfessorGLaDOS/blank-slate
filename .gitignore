@@ -1,19 +1,42 @@
-# Godot 4 generated files
-.godot/
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+*.VC.db
+*.opensdf
+*.sdf
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+.vs/
+*.user
+*.userprefs
 
-# Godot import files (re-generated on open)
-*.import
+# Generated Visual Studio / Rider
+*.VC.opendb
+.idea/
 
-# Export templates and builds
-export/
-build/
-*.pck
-*.zip
+# Compiled
+*.dll
+*.exe
+*.pdb
+*.lib
+*.app
 
-# OS files
+# Local content caches
+**/AssetRegistry.bin
+
+# OS
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Legacy Godot (if regenerated)
+.godot/
+*.import
 
 # Editor backups
 *.tmp
